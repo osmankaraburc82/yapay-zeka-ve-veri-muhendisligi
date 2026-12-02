@@ -1,0 +1,11 @@
+{
+    "gecerli_kayit_sayisi": 5,
+    "maksimum_irtifa": 21000,
+    "irtifalar": [
+        10500,
+        12400,
+        15800,
+        18200,
+        21000
+    ]
+}

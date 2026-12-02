@@ -1,0 +1,12 @@
+{
+    "ucak_kodu": "TC-JHK",
+    "maksimum_irtifa": 21000,
+    "kayit_sayisi": 5,
+    "irtifa_gecmisi": [
+        10500,
+        12400,
+        15800,
+        18200,
+        21000
+    ]
+}
