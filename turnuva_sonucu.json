@@ -1,0 +1,21 @@
+{
+    "sampiyon": "Mert",
+    "ust_turdakiler": [
+        "Mert",
+        "Selin"
+    ],
+    "sirali_tablo": [
+        {
+            "oyuncu": "Mert",
+            "skor": 2100
+        },
+        {
+            "oyuncu": "Selin",
+            "skor": 1850
+        },
+        {
+            "oyuncu": "Kaan",
+            "skor": 1450
+        }
+    ]
+}
